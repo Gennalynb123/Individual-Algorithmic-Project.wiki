@@ -2,7 +2,7 @@ Week 0 - Test Prep Study
 
 **5.1 - 5.2 Notes:**
 
-5.1 Beneficial and Harmful Effects: Effects of a computing innovation can be both beneficial and harmful
+**5.1 Beneficial and Harmful Effects**: Effects of a computing innovation can be both beneficial and harmful
 
 Essential Knowledge (Video 1):
 - People create computing innovations
@@ -15,7 +15,7 @@ Essential Knowledge (Video 2):
 - Computing innovation can be used in ways that their creators had not originally intended (ex: world wide web, targeted advertising, machine learning and data mining)
 - Some of the ways computing innovations can be sued may have a harmful impact on society, the economy, or culture
 
-5.2 Digital Divide: Specific issues contribute to the digital divide
+**5.2 Digital Divide**: Specific issues contribute to the digital divide
 Essential Knowledge
 - Internet access varies between socioeconomic, geographic, and demographic characteristics, as well as between countries
 - The digital divide reverse to differing access to computing devices and the internet, based on socioeconomic, geographic, or demographic characteristics
