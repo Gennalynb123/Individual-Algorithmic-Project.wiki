@@ -25,5 +25,6 @@ Essential Knowledge
 - Internet access varies between socioeconomic, geographic, and demographic characteristics, as well as between countries
 
 
+![image](https://user-images.githubusercontent.com/89223650/157564808-c7b6b996-f91a-4710-b446-9ff890712d61.png)
 
 
