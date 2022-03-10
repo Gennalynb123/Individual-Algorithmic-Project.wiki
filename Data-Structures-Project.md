@@ -9,11 +9,11 @@
 | Christmas Tree | [Replit runtime](https://replit.com/@GennalynBongola/Tree#main.py) | [Commit](https://github.com/Gennalynb123/Individual-Algorithmic-Project/blob/main/templates/Tree.py) |
 | Animation | [Replit runtime](https://replit.com/@GennalynBongola/Boat-Animation-1#main.py) | [Commit](https://github.com/Gennalynb123/Individual-Algorithmic-Project/blob/main/templates/animation.py) |
 
-### TT0 Notes
+![image](https://user-images.githubusercontent.com/89223650/157573109-d423a806-cba4-4b01-95a5-68252827e6bc.png)
 
-### Exception Handling - Python Try-Except-Finally
+![image](https://user-images.githubusercontent.com/89223650/157573195-1af01281-15a6-4eb0-8fe8-57ac4552dc7f.png)
 
-When an error occurs, or "except"ion as we call it, Python will normally stop and generate an error message.
-These exceptions can be handled using the try statement:
-![image](https://user-images.githubusercontent.com/89223650/157572973-050f52b6-0db1-4516-b5b8-0fc85784fd6b.png)
+![image](https://user-images.githubusercontent.com/89223650/157573303-a3ca43c8-39a0-4929-bd40-8cc6686392b9.png)
+
+
 
