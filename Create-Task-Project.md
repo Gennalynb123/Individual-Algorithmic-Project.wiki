@@ -1,7 +1,9 @@
-[PBL Create Performance Task (Maze Game)](https://github.com/sanvi1855544/p3-avatar/issues/43)
+[PBL Create Performance Task (Maze Game)](http://54.153.91.79/ricknmorty/)
 
 
 <img width="820" alt="Screen Shot 2022-02-11 at 11 49 18 AM" src="https://user-images.githubusercontent.com/89224082/153659695-a6f0f553-057a-4c5a-97d1-358dabafb96d.png">
+
+[Original Issue](https://github.com/sanvi1855544/p3-avatar/issues/42)
 
 **Create Performance Task Description and Outline**
 Components:
