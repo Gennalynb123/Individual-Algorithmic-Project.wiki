@@ -1,4 +1,5 @@
 ## Data Structures Project (Documentation, code snippets, links to Github and Replit)
+### (code snippets for learning, links to Github code, replit runtime)
 
 1. Menu and sub-menu 
 - [replit runtime](https://replit.com/@GennalynBongola/menu)
