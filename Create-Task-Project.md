@@ -5,11 +5,11 @@
 
 **Create Performance Task Description and Outline**
 Components:
-- Program code
-- video
-- written response
+- [Program code](https://github.com/sanvi1855544/p3-avatar/commit/0de7082c44d375c5924385a7d7e3ef98a361a45f)
+- [Video](https://drive.google.com/file/d/1bZNNys1XnM2e58jX8EcUvTMtB_8MngjU/view?usp=sharing)
+- [Written response](https://docs.google.com/document/d/13lMFs-jOwhEutvVQoaM4N0CthP0J4J3o2h7hpNbUnMc/edit?usp=sharing)
 
 **Requirements:**
 - input and output
-- use list/array
-- make and use a student-developed procedure/function that contains an algorithm and includes sequencing, selection, iteration
+- use [list/array](https://github.com/sanvi1855544/p3-avatar/commit/0de7082c44d375c5924385a7d7e3ef98a361a45f#diff-6a1d49941a6ea6338d2148567acc266a38a5081ba820722f4f2ab336b2d4410fR101)
+- make and use a student-developed procedure/function that contains an algorithm and includes sequencing, [selection](https://github.com/sanvi1855544/p3-avatar/commit/0de7082c44d375c5924385a7d7e3ef98a361a45f#diff-6a1d49941a6ea6338d2148567acc266a38a5081ba820722f4f2ab336b2d4410fR88-R94), [iteration](https://github.com/sanvi1855544/p3-avatar/commit/0de7082c44d375c5924385a7d7e3ef98a361a45f#diff-6a1d49941a6ea6338d2148567acc266a38a5081ba820722f4f2ab336b2d4410fR304-R307)
