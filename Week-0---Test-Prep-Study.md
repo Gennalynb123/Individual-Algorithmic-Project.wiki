@@ -1,6 +1,6 @@
-### ## Week 0 - Test Prep Study
+## Week 0 - Test Prep Study
 
-**5.1 - 5.2 Notes:**
+### **5.1 - 5.2 Notes:**
 
 **5.1 Beneficial and Harmful Effects**: Effects of a computing innovation can be both beneficial and harmful
 
@@ -28,7 +28,7 @@ Essential Knowledge
 ![image](https://user-images.githubusercontent.com/89223650/157564808-c7b6b996-f91a-4710-b446-9ff890712d61.png)
 
 
-**GitHub Actions:**
+## **GitHub Actions:**
 **5.1**
 1) The **internet** allows for easy access and sharing of information. However, problems involve hacking and misleading information. **Social media**, like Instagram, allows people to share their photos and experiences with other people from a distance. However, problems involving addition and cyber bullying arose from this invention. **Online video games** allow people to play games online with people from around the world. However, problems involving addiction, cyber bullying, and eye strain arose from this.
 2) Dopamine is a types of neurotransmitter that your body makes. It is used to send messages between nerve cells. Dopamine applies to the pleasure aspect of our brain. When we use technology or social media, dopamine is often released, causing us to create a positive connotation with technology and social media, ultimately causing addition and neglect from reality.
