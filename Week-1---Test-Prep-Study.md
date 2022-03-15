@@ -44,4 +44,8 @@ Essential Knowledge:
 5.
 6.
 
+### 5.4 - Crowdsourcing
+1.
+2.
+
 
