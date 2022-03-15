@@ -2,7 +2,7 @@
 
 ### 5.3-5.4 Notes:
 
-**5.3: Computing Bias **
+**5.3: Computing Bias**
 
 Essential Knowledge:
 * bias exists in computing innovations
