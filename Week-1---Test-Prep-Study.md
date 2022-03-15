@@ -37,7 +37,7 @@ Essential Knowledge:
 
 ## GitHub Actions:
 ### 5.3 - Computing Bias 
-1.
+1. No, I think that the owner of this computer did not think this was intentional.
 2.
 3.
 4.
