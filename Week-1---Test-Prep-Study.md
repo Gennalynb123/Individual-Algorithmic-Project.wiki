@@ -17,4 +17,6 @@ Essential Knowledge:
 ![image](https://user-images.githubusercontent.com/89223650/158396722-bca11143-c6b5-4c45-aa25-f0345d5b81d2.png)
 ![image](https://user-images.githubusercontent.com/89223650/158396761-ba863821-883c-4843-812e-6617ca3a153e.png)
 ![image](https://user-images.githubusercontent.com/89223650/158396840-496a40fe-12db-4aab-8bfb-8faf1e5b4533.png)
+![image](https://user-images.githubusercontent.com/89223650/158397184-32266065-94c7-490b-ba3c-f897abb115fe.png)
+![image](https://user-images.githubusercontent.com/89223650/158397238-a1cdfcc9-5850-4755-9089-acfb9979fb18.png)
 
