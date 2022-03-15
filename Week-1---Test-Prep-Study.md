@@ -38,14 +38,14 @@ Essential Knowledge:
 ## GitHub Actions:
 ### 5.3 - Computing Bias 
 1. No, I think that the owner of this computer did not think this was intentional.
-2.
-3.
-4.
-5.
-6.
+2. I think that the man believed that 
+3. I think this happened through a lack of testing with different races and ethnicities, and through the development of the camera by a white man without a person of color in the development team.
+4. Yes, this is harmful. However, I do not believe that it is meant or intended to be harmful or exclusive.
+5. Yes, this should definitely be corrected.
+6. In order to produce a better outcome, a development team must make sure their team is diverse with a wide set of perspectives, allowing for a lesser chance of bias in computing. Much more testing must also take place, and should be tested by people of different races, ethnicities, and backgrounds. I should also reach out to a wide variety of different people for suggestions and feedback on whatever project I am working on.
 
 ### 5.4 - Crowdsourcing
-1.
-2.
+1. A crowdsource idea can be creating a google form and sending it in the general slack channel to allow all different types of students in the CSP community to put in their feedback and suggestions for whatever questions or ideas I put in the google form.
+2. Del Norte crowdsourcing can be created in a similar way, allowing for an even wider selection of suggestions and perspectives. I could final my project with crowdsourcing by asking many people of different backgrounds to test my website and provide different suggestions and feedback.
 
 
