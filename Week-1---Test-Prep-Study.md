@@ -10,4 +10,8 @@ Essential Knowledge:
 * programmers should take action to reduce bias in algorithms used for computing innovations as a way of combating existing human biases
 * biases can be embedded at all levels of software development
 
-![image](https://user-images.githubusercontent.com/89223650/158396455-65759eb2-23cd-4a70-9112-b7ac4a4586a9.png)
+![image](https://user-images.githubusercontent.com/89223650/158396455-65759eb2-23cd-4a70-9112-b7ac4a4586a9.png) 
+![image](https://user-images.githubusercontent.com/89223650/158396722-bca11143-c6b5-4c45-aa25-f0345d5b81d2.png)
+![image](https://user-images.githubusercontent.com/89223650/158396761-ba863821-883c-4843-812e-6617ca3a153e.png)
+![image](https://user-images.githubusercontent.com/89223650/158396840-496a40fe-12db-4aab-8bfb-8faf1e5b4533.png)
+
