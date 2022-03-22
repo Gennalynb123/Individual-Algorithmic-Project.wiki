@@ -25,3 +25,8 @@ Essential Knowledge:
 ### 5.6 Safe Computing
 Essential Knowledge:
 * 
+
+### GitHub Actions:
+5.5
+
+5.6
