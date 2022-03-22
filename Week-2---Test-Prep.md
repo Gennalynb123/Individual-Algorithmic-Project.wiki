@@ -1,1 +1,23 @@
-5.5 - 5.6
+## 5.5 - 5.6 Notes/Github Actions
+
+### 5.5 - Legal and Ethical Concerns
+Essential Knowledge:
+* the use of computing can raise legal and ethical concerns
+* material created on a computer is the intellectual property of the creator or an organization
+* ease of access and distribution of digitized information raises intellectual property concerns regarding ownership, value, and use
+* measures should be taken to safeguard intellectual property
+* use of material created by someone else without permission and presented as one's own is plagiarism and may have legal consequences
+* some examples of legal ways to use materials created by someone else include:
+- creative commons: a public license that enables the free distribution of an otherwise copyrighted work. This is used when the content creator wants to give others the right to share, use and build upon the work they have created.
+- open source: programs are made freely available and may be redistributed and modified
+- open access: online research output free of any and all restriction on access and free of many restrictions on use, such as copyright or license restrictions
+* the use of material created by someone other than you should always be cited
+* creative commons, open source, and open access have enabled broad access to digital information
+* as with any technology or medium, using computing to harm individuals or groups of people raises legal and ethical concerns
+* computing can play a role in social and political issues, which in turn often raises legal and ethical concerns
+* digital divide raises ethical concerns around computing
+* development of software allows access to digital media downloads and streaming
+* the existence of computing devices that collect and analyze data by continuously monitoring activities
+
+
+### 5.6 Safe Computing
