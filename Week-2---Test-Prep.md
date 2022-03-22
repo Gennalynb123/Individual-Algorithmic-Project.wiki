@@ -26,7 +26,16 @@ Essential Knowledge:
 
 ### 5.6 Safe Computing
 Essential Knowledge:
-* 
+* risks to privacy can occur from collecting and storing personal data on a computer
+* personally identifiable information (PII) is information about an individual that identifies, links, relates, or describes them (includes age, race, phone numbers, medical info, financial info)
+* search engines can record and maintain a history of searches made by users
+* websites can record and maintain a history of individuals who have viewed their pages
+* devices, websites, and networks can collect information about a user's location
+* technology enables the collection, use and exploitation of information about, by, and for individuals, groups and institutions
+* search engines can use search history to suggest websites or for targeted marketing
+* disparate personal data, such as geolocation, cookies, and browsing history, can be aggregated to create knowledge about an individual
+* PII and other information placed online can be used to enhance a user's online experiences
+
 
 ### GitHub Actions:
 5.5
