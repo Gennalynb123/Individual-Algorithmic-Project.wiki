@@ -48,11 +48,11 @@ Essential Knowledge:
 ![image](https://user-images.githubusercontent.com/89223650/159555113-45d1e25a-8b64-465b-b875-ef581d4e5005.png)
 
 ### GitHub Actions:
-5.5
+**5.5**
 1) The GitHub general public license is similar to the licenses noted above, because they both allow for open access of information provided in a repository, which includes information like code, plans, issues, and contributors' information.
-2)
+2) The GNU General Public License allows other people from the internet to change and edit versions of the code in order to have new suggestions from others on the internet.
 
-5.6
+**5.6**
 1) A PII that I have seen on project in CompSci Principles is in the ReadMe where the contributors are listed. There, the name of the contributor and their github id is provided.
 2) PII can be very helpful in certain situations. However, it can be very dangerous if it is open information provided to the public. My exposure for PII is mainly with social media, which is common for the younger generation.
 3) Good passwords are several characters long, with a wide variety of characters. Bad passwords are very short, very guessable, or maybe very forgettable for the user to remember. Another step that is used to assist in authentication is a verification code sent to a user's phone number or email.
