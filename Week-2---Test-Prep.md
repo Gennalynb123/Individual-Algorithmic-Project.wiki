@@ -19,5 +19,9 @@ Essential Knowledge:
 * development of software allows access to digital media downloads and streaming
 * the existence of computing devices that collect and analyze data by continuously monitoring activities
 
+![image](https://user-images.githubusercontent.com/89223650/159540764-16f3c552-fca5-4447-a316-f30323fd88d8.png)
+
 
 ### 5.6 Safe Computing
+Essential Knowledge:
+* 
