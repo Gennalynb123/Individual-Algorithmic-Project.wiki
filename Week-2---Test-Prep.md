@@ -52,6 +52,9 @@ Essential Knowledge:
 1) The GitHub general public license is similar to the licenses noted above, because they both allow for open access of information provided in a repository, which includes information like code, plans, issues, and contributors' information.
 2) The GNU General Public License allows other people from the internet to change and edit versions of the code in order to have new suggestions from others on the internet.
 
+![image](https://user-images.githubusercontent.com/89223650/159822064-d3eebff3-dbda-41d4-872c-74d22762186f.png)
+
+
 **5.6**
 1) A PII that I have seen on project in CompSci Principles is in the ReadMe where the contributors are listed. There, the name of the contributor and their github id is provided.
 2) PII can be very helpful in certain situations. However, it can be very dangerous if it is open information provided to the public. My exposure for PII is mainly with social media, which is common for the younger generation.
