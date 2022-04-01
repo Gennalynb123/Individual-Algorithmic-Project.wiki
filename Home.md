@@ -5,4 +5,5 @@ Welcome to Gennalyn's individual project wiki!
 ![image](https://user-images.githubusercontent.com/89223650/160952579-68e19e34-e7d2-4783-910c-4a3174baf7af.png)![image](https://user-images.githubusercontent.com/89223650/160952687-3a8cf11d-72b3-449c-aeae-6768b4e1d80e.png)![image](https://user-images.githubusercontent.com/89223650/160952616-ca3553c3-b4ee-4c72-ba34-6c7038bacc73.png)
 
 
-![image](https://user-images.githubusercontent.com/89223650/161322195-ba46077a-318e-4828-a1fd-cc9c76668c31.png)![image](https://user-images.githubusercontent.com/89223650/161321903-ea08b5ec-d031-4f8d-8f8e-95f92046134e.png)![image](https://user-images.githubusercontent.com/89223650/161322235-7049c2ad-fc3f-4d6e-b41e-c55f69c0a30e.png)
+![image](https://user-images.githubusercontent.com/89223650/161322195-ba46077a-318e-4828-a1fd-cc9c76668c31.png)![image](https://user-images.githubusercontent.com/89223650/161321903-ea08b5ec-d031-4f8d-8f8e-95f92046134e.png)
+![image](https://user-images.githubusercontent.com/89223650/161322343-71b0bfe9-cf27-4786-9378-3ef28d93aec0.png)
