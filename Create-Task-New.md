@@ -5,6 +5,6 @@
 | CSP Create Task Requirements  | 
 | ------------- |
 | Video |  
-| Write Up | 
+| [Write Up]() | 
 | Runtime | 
 
