@@ -2,9 +2,6 @@
 **Score: 38/50**
 
 ![image](https://user-images.githubusercontent.com/89223650/164295984-21123c2c-72ea-42d6-b8f7-12a580a74819.png)
-![image](https://user-images.githubusercontent.com/89223650/164296007-176282a3-a5b9-4faf-89d7-40de034976b4.png)
-
-
 
 **5.)** B) The cookies created during the anonymous browsing session were deleted, no information exists in the browser to inform future visits to the same website. Thus, any shopping cart items will not be available for future purchase. If a user is working from a network, such as at work or at school, the administrator of that network can monitor all activity of a user, including information that is sent to the Internet.
 
@@ -30,4 +27,5 @@
 
 **50.** C)  If a negative of the original image is made, each RGB triplet value will be computed by subtracting the original value from 255. The original value can then be restored by subtracting the new value from 255. This process is lossless because the exact original can be restored. By copying pixels from one part of the image to another part of the image, the old RGB values of the pixels have been lost.
 
+![image](https://user-images.githubusercontent.com/89223650/164296191-5348a85d-5955-414d-9284-8e2ede189cd9.png)
 
