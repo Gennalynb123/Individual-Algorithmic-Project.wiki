@@ -1,9 +1,9 @@
 ### Finals - Quiz 1
 **Score: 38/50**
 
-5. B) The cookies created during the anonymous browsing session were deleted, no information exists in the browser to inform future visits to the same website. Thus, any shopping cart items will not be available for future purchase. If a user is working from a network, such as at work or at school, the administrator of that network can monitor all activity of a user, including information that is sent to the Internet.
+**5)** B) The cookies created during the anonymous browsing session were deleted, no information exists in the browser to inform future visits to the same website. Thus, any shopping cart items will not be available for future purchase. If a user is working from a network, such as at work or at school, the administrator of that network can monitor all activity of a user, including information that is sent to the Internet.
 
-12. A) An audio signal of the customer’s voice is needed when the customer describes the issue in the upgraded system. It is not needed in the original system. The customer’s keypad selection is used in the original system but not in the upgraded system. The customer’s phone number is captured in upgraded system; however, it is not needed to direct a call to the appropriate destination. The customer’s phone number is captured in upgraded system; however, it is not needed to direct a call to the appropriate destination.
+**12.** A) An audio signal of the customer’s voice is needed when the customer describes the issue in the upgraded system. It is not needed in the original system. The customer’s keypad selection is used in the original system but not in the upgraded system. The customer’s phone number is captured in upgraded system; however, it is not needed to direct a call to the appropriate destination. The customer’s phone number is captured in upgraded system; however, it is not needed to direct a call to the appropriate destination.
 
 13. C) Weather patterns are not tracked in the metadata. (knowledge from data)
 
